@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChronicCare App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f7fb;
+      color: #333;
+    }
+
+    header {
+      background-color: #2a7de1;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #1f5fb5;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      color: #2a7de1;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #2a7de1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    button {
+      background-color: #2a7de1;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .test{
+      font-Family:Arial narrow;
+      font-size: 15px;
+    }
+
+    button:hover {
+      background-color: #1f5fb5;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>ChronicCare</h1>
+  <p>A Global Centralised Chronic Illness Monitoring </p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#features">Features</a>
+  <a href="#impact">Impact</a>
+</nav>
+
+<section class="hero">
+  <h1>Your Health in One App.</h1>
+  <p>
+    ChronicCare connects patients, caregivers, and clinics into one unified system
+    to improve chronic illness management.
+  </p>
+  <button onclick="showPopup()">Get Started</button>
+</section>
+
+<section id="about">
+  <h2>About ChronicCare</h2>
+  <p>
+    ChronicCare is a centralized health platform designed to help individuals manage
+    chronic illnesses such as diabetes, hypertension, HIV, and asthma.
+    It provides real-time tracking, medication reminders, and seamless communication
+    with healthcare providers.
+  </p>
+</section>
+
+<section id="features">
+  <h2>Key Features</h2>
+  <div class="features">
+
+    <div class="card">
+      <h3>Health Tracking</h3>
+      <p>Log and monitor vital health data daily.</p>
+    </div>
+
+    <div class="card">
+      <h3>Medication Reminders</h3>
+      <p>Never miss a dose with smart alerts.</p>
+    </div>
+
+    <div class="card">
+      <h3>Emergency Alerts</h3>
+      <p>Send instant alerts to caregivers and clinics.</p>
+    </div>
+
+    <div class="card">
+      <h3>Offline Access</h3>
+      <p>Works even without internet, syncing later.</p>
+    </div>
+
+    <div class="card">
+      <h3>Clinic Integration</h3>
+      <p>Share your data directly with healthcare providers.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="impact">
+  <h2 style="text-align: center;">Why It Matters</h2>
+  <p>
+    ChronicCare matters because millions of people living with chronic illnesses often struggle to monitor and manage their health effectively. Conditions such as HIV, hypertension, diabetes, asthma, and depression can be silent, with complications developing before symptoms appear. Many individuals lack access to reliable health information, timely reminders, or tools to track their condition, which increases the risk of preventable complications and hospitalizations. An app provides a centralized, accessible, and user-friendly platform for education, monitoring, and self-management. It empowers users to take control of their health, track symptoms, receive alerts, and access resources anytime, anywhere. By bridging the gap between healthcare services and individuals, it reduces strain on overburdened healthcare systems, promotes early intervention, and improves overall health outcomes. Globally and locally, such digital solutions are crucial in making healthcare proactive rather than reactive, helping people live healthier, longer, and more independent lives.
+  </p>
+</section>
+
+<footer>
+    <p style="font-family:Lucida Handwriting; font-size:16px;">Chronic Care is made for Chronic Patient to ease the pressures of life.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
